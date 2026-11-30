@@ -1,0 +1,21 @@
+{
+    "last_updated": "2026-11-30T02:45:18.789292Z",
+    "show_name": "Doraemon Movie",
+    "language": "Hindi",
+    "category": "cartoons",
+    "description": "Auto-generated category for Doraemon Movie.",
+    "total_episodes": 1,
+    "episodes": [
+        {
+            "id": "BquiFv_i_rM",
+            "title": "Doraemon Movie: Nobita and Peko in Hindi | Full Movie HD | Doraemon New 🍿🎥",
+            "url": "https://www.youtube.com/watch?v=BquiFv_i_rM",
+            "duration": 6698,
+            "view_count": 70089,
+            "uploader": "Rise Quietly",
+            "category": "cartoons/doraemon_movie",
+            "thumbnail": "https://i.ytimg.com/vi/BquiFv_i_rM/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCTdTneB_Y-Ti3GVZaUmslJbLJ-2w",
+            "show_name": "Doraemon Movie"
+        }
+    ]
+}
