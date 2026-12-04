@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-02T16:49:50.144130Z",
+    "last_updated": "2026-12-04T09:51:07.644217Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 33,
+    "total_episodes": 34,
     "episodes": [
         {
             "id": "w4EZwfxmPYg",
@@ -176,7 +176,7 @@
             "title": "बेकार भोजन | Bas Karo Henry | बच्चों के लिए कार्टून | Hindi Cartoons",
             "url": "https://www.youtube.com/watch?v=mIPXHZ5mMX8",
             "duration": 3601,
-            "view_count": 4042469,
+            "view_count": 4043793,
             "uploader": "Bas Karo Henry",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/mIPXHZ5mMX8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWJNCBniwaKC1Y5gWVrYA4eC9k3w",
@@ -367,6 +367,17 @@
             "uploader": "Oggy Hindi - हिन्दी",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/_Ih1p6SPsZc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDEN4qcJ1c_kKptxYsCQ0fI6Qg5nQ",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "5tDtnFq6ldA",
+            "title": "टिड्डियों के साथ क्रिसमस Oggy and the Cockroaches हिंदी Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=5tDtnFq6ldA",
+            "duration": 4435,
+            "view_count": 212560,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/5tDtnFq6ldA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCB6952uWEjoYCJgnogVGa-t3xvLA",
             "show_name": "Various Cartoons"
         }
     ]
