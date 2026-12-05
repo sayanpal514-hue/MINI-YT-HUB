@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-05T01:19:48.798405Z",
+    "last_updated": "2026-12-05T09:11:46.445991Z",
     "show_name": "Spy X Family",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Spy X Family.",
-    "total_episodes": 76,
+    "total_episodes": 77,
     "episodes": [
         {
             "id": "pRuW10v8Wn4",
             "title": "Spy x Family Season 1 full Story Explained in Hindi' #spyxfamily",
             "url": "https://www.youtube.com/watch?v=pRuW10v8Wn4",
             "duration": 2732,
-            "view_count": 168396,
+            "view_count": 168437,
             "uploader": "MUSSU EXPLAINER",
             "category": "anime/spy_x_family",
             "thumbnail": "https://i.ytimg.com/vi/pRuW10v8Wn4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLARFkuKIQlo2eIMq9hxXNgby5-2eA"
@@ -765,6 +765,16 @@
             "uploader": "Crunchyroll",
             "category": "anime/spy_x_family",
             "thumbnail": "https://i.ytimg.com/vi/drEyZG1zbS4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDhoCH4iAP-replkBJRGK95LWzxEA"
+        },
+        {
+            "id": "A09BpNf_xqE",
+            "title": "Spy x Family ABRIDGED - Episode 01",
+            "url": "https://www.youtube.com/watch?v=A09BpNf_xqE",
+            "duration": 1093,
+            "view_count": 2368772,
+            "uploader": "JoyRide",
+            "category": "anime/spy_x_family",
+            "thumbnail": "https://i.ytimg.com/vi/A09BpNf_xqE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCuX5fUGOdknbvHcRUvszNGRGGqJA"
         }
     ]
 }
