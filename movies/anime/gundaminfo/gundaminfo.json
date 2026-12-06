@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-05T23:54:36.099630Z",
+    "last_updated": "2026-12-06T04:33:16.130367Z",
     "show_name": "Gundaminfo",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Gundaminfo.",
-    "total_episodes": 132,
+    "total_episodes": 133,
     "episodes": [
         {
             "id": "WFC8TBSPqFw",
@@ -1397,7 +1397,7 @@
             "title": "Special Digest | \"MOBILE SUIT GUNDAM SEED\"",
             "url": "https://www.youtube.com/watch?v=ZRsngtNbCyo",
             "duration": 1871,
-            "view_count": 50000,
+            "view_count": 51000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/ZRsngtNbCyo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCaCUwKO24KhWiVDsQr4mrNLuYhcw",
@@ -1452,10 +1452,21 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode23",
             "url": "https://www.youtube.com/watch?v=bZ8kSRlKANg",
             "duration": 1462,
-            "view_count": 10000,
+            "view_count": 11000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/bZ8kSRlKANg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBZK47xBzFdLmhI8fEPEi1ozEiO6g",
+            "channel": null
+        },
+        {
+            "id": "l7Cc66TYVjk",
+            "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode24",
+            "url": "https://www.youtube.com/watch?v=l7Cc66TYVjk",
+            "duration": 1461,
+            "view_count": 1700,
+            "uploader": null,
+            "category": "anime/gundaminfo",
+            "thumbnail": "https://i.ytimg.com/vi/l7Cc66TYVjk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-wfDz8qPLr4qo3ptREuWhz90-Iw",
             "channel": null
         }
     ]

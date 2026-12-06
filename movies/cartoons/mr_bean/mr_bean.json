@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-05T23:54:36.336228Z",
+    "last_updated": "2026-12-06T04:33:16.188050Z",
     "show_name": "Mr Bean",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Mr Bean.",
-    "total_episodes": 170,
+    "total_episodes": 171,
     "episodes": [
         {
             "id": "niVDwHZ8lh0",
@@ -321,8 +321,8 @@
             "title": "Mr Bean's Mobile Home! | Mr Bean Animated season 3 | Full Episodes | Mr Bean",
             "url": "https://www.youtube.com/watch?v=HhXE_pCeaCs",
             "duration": 3303,
-            "view_count": 2507867,
-            "uploader": "Mr Bean",
+            "view_count": null,
+            "uploader": null,
             "category": "cartoons/mr_bean",
             "thumbnail": "https://i.ytimg.com/vi/HhXE_pCeaCs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDwcwuW6lci_v5ZSfqTONHXoWE30A"
         },
@@ -781,8 +781,8 @@
             "title": "👔🐻 Big TV | Mr Bean | Family Fun Cartoons",
             "url": "https://www.youtube.com/watch?v=I37QfexteQ8",
             "duration": 1268,
-            "view_count": 1361290,
-            "uploader": "Talking Tom & Friends TV",
+            "view_count": null,
+            "uploader": null,
             "category": "cartoons/mr_bean",
             "thumbnail": "https://i.ytimg.com/vi/I37QfexteQ8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBWmXLWqvxDyjdA1sDCFnhcGyXTtQ"
         },
@@ -1101,8 +1101,8 @@
             "title": "Mr Bean’s Drone Rescue Mission! | 4K | Mr Bean Animated Season 4 | FULL COMPILATION",
             "url": "https://www.youtube.com/watch?v=YjvEaquQ_9E",
             "duration": 4809,
-            "view_count": 1014274,
-            "uploader": "Mr Bean World",
+            "view_count": null,
+            "uploader": null,
             "category": "cartoons/mr_bean",
             "thumbnail": "https://i.ytimg.com/vi/YjvEaquQ_9E/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBtTYQjhHnur6g6PnUkRDzIREMAg"
         },
@@ -1121,10 +1121,10 @@
             "title": "Mr Bean’s Train Ticket Flies Away! | 4K | Mr Bean Animated Season 4 | FULL COMPILATION",
             "url": "https://www.youtube.com/watch?v=tybEvTVdL60",
             "duration": 4809,
-            "view_count": 1070962,
-            "uploader": "Mr Bean World",
+            "view_count": null,
+            "uploader": null,
             "category": "cartoons/mr_bean",
-            "thumbnail": "https://i.ytimg.com/vi/tybEvTVdL60/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLAtFgbwugIhjkcyko4hI664jHMH8A"
+            "thumbnail": "https://i.ytimg.com/vi/tybEvTVdL60/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLALjnuhYpfTpkkeuBm2cvzYGCxhlA"
         },
         {
             "id": "78gTW6V_vMs",
@@ -1231,10 +1231,10 @@
             "title": "मिस्टर बीन खुदाई करने जाते हैं | मिस्टर बीन एनिमेटेड | पूर्ण एपिसोड | मिस्टर बीन हिंदी",
             "url": "https://www.youtube.com/watch?v=YM1Yv6i17uE",
             "duration": 2691,
-            "view_count": 413203,
-            "uploader": "Mr Bean Hindi",
+            "view_count": null,
+            "uploader": null,
             "category": "cartoons/mr_bean",
-            "thumbnail": "https://i.ytimg.com/vi/YM1Yv6i17uE/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCVB2ttxc9yBus3GEeVe-ZOyH_2oA"
+            "thumbnail": "https://i.ytimg.com/vi/YM1Yv6i17uE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDB9masXgj8hu72BvGsVmgzPSrx1Q"
         },
         {
             "id": "W9suBMVysz8",
@@ -1705,6 +1705,16 @@
             "uploader": null,
             "category": "cartoons/mr_bean",
             "thumbnail": "https://i.ytimg.com/vi/00gvdE7EGF0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDypbzq6YtJEzE5xSZaYreSG57LFw"
+        },
+        {
+            "id": "eFcpMXy6Ulw",
+            "title": "The Christmas Countdown Begins With Mr Bean! | Funny Episodes | 4K | Mr Bean TV",
+            "url": "https://www.youtube.com/watch?v=eFcpMXy6Ulw",
+            "duration": 3610,
+            "view_count": null,
+            "uploader": null,
+            "category": "cartoons/mr_bean",
+            "thumbnail": "https://i.ytimg.com/vi/eFcpMXy6Ulw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTvykgTs44SnPSAGhJ_mAE6HZ65w"
         }
     ]
 }
