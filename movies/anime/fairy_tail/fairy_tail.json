@@ -1,18 +1,18 @@
 {
-    "last_updated": "2026-12-07T02:52:54.252649Z",
+    "last_updated": "2026-12-07T12:18:47.112095Z",
     "show_name": "Fairy Tail",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Fairy Tail.",
-    "total_episodes": 199,
+    "total_episodes": 200,
     "episodes": [
         {
             "id": "pGN56s0f3lo",
             "title": "Weakest Orphan Is Trained By A Legendary Dragon And Becomes The Powerful Mage Explained in hindi",
             "url": "https://www.youtube.com/watch?v=pGN56s0f3lo",
             "duration": 5075,
-            "view_count": 1096312,
-            "uploader": "Anisole",
+            "view_count": null,
+            "uploader": null,
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/pGN56s0f3lo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-rL2dDT0O90ksZhoUPwCpZXs-hg"
         },
@@ -171,8 +171,8 @@
             "title": "प्यार का तड़का | The Secret Ingredient in Hindi | @HindiFairyTales",
             "url": "https://www.youtube.com/watch?v=UISirTf4HKM",
             "duration": 805,
-            "view_count": 3774128,
-            "uploader": "Hindi Fairy Tales",
+            "view_count": null,
+            "uploader": null,
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/UISirTf4HKM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDgOhf-DokHLJr0TaHf0GXewOsw6w"
         },
@@ -1995,6 +1995,16 @@
             "uploader": "OtakuVerse",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/Sn6wRomXq6k/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD15_IYdF0KYdmHuebPgIzGDuRV4g"
+        },
+        {
+            "id": "5vAbWGPDXV0",
+            "title": "Cinderella | Full Cartoon Movie | Super Hit Animation Movie | Kiddo Toons Hindi",
+            "url": "https://www.youtube.com/watch?v=5vAbWGPDXV0",
+            "duration": 5257,
+            "view_count": null,
+            "uploader": null,
+            "category": "anime/fairy_tail",
+            "thumbnail": "https://i.ytimg.com/vi/5vAbWGPDXV0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDIk_PxprjDg30i089MWQwtQxb6Qw"
         }
     ]
 }
