@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-11T08:06:26.143535Z",
-    "total_movies": 511,
+    "last_updated": "2026-12-12T01:33:41.553403Z",
+    "total_movies": 514,
     "movies": [
         {
             "id": "7rXsRqzUKX8",
@@ -4906,11 +4906,11 @@
             "id": "f8pvXtOTFOs",
             "title": "TRIGGER (2026) Full Movie | Vijay Thalapathy | Tamannaah | New South Indian Hindi Dubbed Movies 2026",
             "url": "https://www.youtube.com/watch?v=f8pvXtOTFOs",
-            "duration": 7931,
-            "view_count": 1184644,
-            "uploader": "ComedyBaaz and A1 Action Hits",
+            "duration": 7901,
+            "view_count": null,
+            "uploader": null,
             "category": "hollywood/thriller",
-            "thumbnail": "https://i.ytimg.com/vi/f8pvXtOTFOs/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBznkG-fNt_oTYyh2Z6QbmNbsHo-A"
+            "thumbnail": "https://i.ytimg.com/vi/f8pvXtOTFOs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAUNDzTHNcL-4b7ItJltgZTzoGO3w"
         },
         {
             "id": "40c_xkHlY3M",
@@ -5111,6 +5111,36 @@
             "uploader": null,
             "category": "hollywood/thriller",
             "thumbnail": "https://i.ytimg.com/vi/OgL3hcXpf7E/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB3XB7NbDUbXIa-4rwpjQmEfK1E0Q"
+        },
+        {
+            "id": "YaXchTsCK9A",
+            "title": "MAVUTA (2026) Full Movie Hindi Dubbed | New South Indian Action Thriller Movie | With English CC",
+            "url": "https://www.youtube.com/watch?v=YaXchTsCK9A",
+            "duration": 7707,
+            "view_count": null,
+            "uploader": null,
+            "category": "hollywood/thriller",
+            "thumbnail": "https://i.ytimg.com/vi/YaXchTsCK9A/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDZDNmLpaxXdDV4jTrsb9rkNOQ2Sg"
+        },
+        {
+            "id": "wRVWfePOXoA",
+            "title": "Psycho (2026) Latest South Hindi Dubbed Movie | Suspense Thriller | Udhayanidhi Stalin, Aditi Rao",
+            "url": "https://www.youtube.com/watch?v=wRVWfePOXoA",
+            "duration": 7215,
+            "view_count": null,
+            "uploader": null,
+            "category": "hollywood/thriller",
+            "thumbnail": "https://i.ytimg.com/vi/wRVWfePOXoA/hq720_custom_2.jpg?sqp=CJjH8tgG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxr59A4T-6Vvp3S1zbWo1dWPmfHQ"
+        },
+        {
+            "id": "n6lo91mC4qc",
+            "title": " THE WORLD'S DEADLIEST ASSASSIN | Episodes 2, 3 & 4 | HINDI DUBBED | Cineverse Movies",
+            "url": "https://www.youtube.com/watch?v=n6lo91mC4qc",
+            "duration": 8237,
+            "view_count": null,
+            "uploader": null,
+            "category": "hollywood/thriller",
+            "thumbnail": "https://i.ytimg.com/vi/n6lo91mC4qc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbR5GrOuTIP9y5_HGKdMuiyhdA7g"
         }
     ]
 }
