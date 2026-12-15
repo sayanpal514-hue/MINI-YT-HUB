@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-14T10:01:46.687066Z",
+    "last_updated": "2026-12-15T07:23:29.052723Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 35,
+    "total_episodes": 36,
     "episodes": [
         {
             "id": "w4EZwfxmPYg",
@@ -389,6 +389,17 @@
             "uploader": "Bas Karo Henry",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/4qq9WhaUods/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBT7vIb5JRCSGMgCs3Oh2wEiCIHg",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "-18AwsmUbq4",
+            "title": "ओगी की छाया Oggy and the Cockroaches हिंदी Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=-18AwsmUbq4",
+            "duration": 3978,
+            "view_count": 306714,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/-18AwsmUbq4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBSKEiKXCGNSHhJs5Aytn2GaxFcGQ",
             "show_name": "Various Cartoons"
         }
     ]

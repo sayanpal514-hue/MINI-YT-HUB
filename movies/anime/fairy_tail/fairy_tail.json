@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-14T10:01:46.619014Z",
+    "last_updated": "2026-12-15T07:23:29.227827Z",
     "show_name": "Fairy Tail",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Fairy Tail.",
-    "total_episodes": 201,
+    "total_episodes": 202,
     "episodes": [
         {
             "id": "pGN56s0f3lo",
             "title": "Weakest Orphan Is Trained By A Legendary Dragon And Becomes The Powerful Mage Explained in hindi",
             "url": "https://www.youtube.com/watch?v=pGN56s0f3lo",
             "duration": 5075,
-            "view_count": 1098648,
+            "view_count": 1099136,
             "uploader": "Anisole",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/pGN56s0f3lo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD-rL2dDT0O90ksZhoUPwCpZXs-hg"
@@ -1841,7 +1841,7 @@
             "title": "Fairy tail episode 1-21 eng dub",
             "url": "https://www.youtube.com/watch?v=ZMw08fScCqg",
             "duration": 24579,
-            "view_count": 358550,
+            "view_count": 359188,
             "uploader": "Animeplus",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/ZMw08fScCqg/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARgxIF0oZTAP&rs=AOn4CLD9V9Hpq0kfMqaf8rD76zUcv6laQg"
@@ -2015,6 +2015,16 @@
             "uploader": "Hindi Drama TV",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/Rx75EJSr7jQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXsRdoyyMnoL2gPDWqKnE4-3yJvw"
+        },
+        {
+            "id": "A0cb9UhFOAY",
+            "title": "Fairy Tail Episode 166 to 170 Explained in Hindi",
+            "url": "https://www.youtube.com/watch?v=A0cb9UhFOAY",
+            "duration": 1235,
+            "view_count": 1046,
+            "uploader": "OtakuVerse",
+            "category": "anime/fairy_tail",
+            "thumbnail": "https://i.ytimg.com/vi/A0cb9UhFOAY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDoTPENHCTK9BzR7498tTH3QJ5qA"
         }
     ]
 }
