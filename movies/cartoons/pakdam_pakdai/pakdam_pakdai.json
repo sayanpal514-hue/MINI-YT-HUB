@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-17T08:50:32.246740Z",
+    "last_updated": "2026-12-17T15:31:18.582817Z",
     "show_name": "Pakdam Pakdai",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Pakdam Pakdai.",
-    "total_episodes": 44,
+    "total_episodes": 45,
     "episodes": [
         {
             "id": "7SplSrjetxU",
             "title": "Doggy Don और चूहो की हुई बदमाशी शांत | Pakdam Pakdai",
             "url": "https://www.youtube.com/watch?v=7SplSrjetxU",
             "duration": 1369,
-            "view_count": 1128145,
+            "view_count": 1128999,
             "uploader": "Pakdam Pakdai",
             "category": "cartoons/pakdam_pakdai",
             "thumbnail": "https://i.ytimg.com/vi/7SplSrjetxU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdmO31Fha8sS58WtYTGog_hC2ACg"
@@ -241,7 +241,7 @@
             "title": "Pakdam Pakdai | Full Episode | Don की Race में बाधा बने 3 शरारती चूहे! 🐭🏁",
             "url": "https://www.youtube.com/watch?v=FDtWEG7aJ5Y",
             "duration": 604,
-            "view_count": 1324220,
+            "view_count": 1324247,
             "uploader": "Sonic Gang",
             "category": "cartoons/pakdam_pakdai",
             "thumbnail": "https://i.ytimg.com/vi/FDtWEG7aJ5Y/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBmZIfdZrQv6f02KuzSYZ3WzCzjKA"
@@ -445,6 +445,16 @@
             "uploader": "Sonic Gang",
             "category": "cartoons/pakdam_pakdai",
             "thumbnail": "https://i.ytimg.com/vi/TcUlnrH2elQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiuofS7Bhjg6gQg4KgB&rs=AOn4CLBF2LHGWgjfFyy1yl1PXJdXo1MD1A&usqp=CBU"
+        },
+        {
+            "id": "7hmV_b7Sqdc",
+            "title": "Pakdam Pakdai | Full Episode | Doggy Don बना Rajdhani, पूँछ में आग लगने पर 🚂🔥🐾",
+            "url": "https://www.youtube.com/watch?v=7hmV_b7Sqdc",
+            "duration": 891,
+            "view_count": 223550,
+            "uploader": "Sonic Gang",
+            "category": "cartoons/pakdam_pakdai",
+            "thumbnail": "https://i.ytimg.com/vi/7hmV_b7Sqdc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBIE11Fs7sq6ARkxFDHS7ryx4wK_g"
         }
     ]
 }
