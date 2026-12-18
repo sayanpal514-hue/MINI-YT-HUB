@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-17T23:15:38.489785Z",
+    "last_updated": "2026-12-18T02:22:30.353280Z",
     "show_name": "Gundaminfo",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Gundaminfo.",
-    "total_episodes": 143,
+    "total_episodes": 144,
     "episodes": [
         {
             "id": "WFC8TBSPqFw",
@@ -1573,10 +1573,21 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode35",
             "url": "https://www.youtube.com/watch?v=Jvi-JOj7nug",
             "duration": 1462,
-            "view_count": 7900,
+            "view_count": 8300,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/Jvi-JOj7nug/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAJjhlx4Tt0GLt8F4fsV70c3khEZA",
+            "channel": null
+        },
+        {
+            "id": "PR-z7GkyEzg",
+            "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode36",
+            "url": "https://www.youtube.com/watch?v=PR-z7GkyEzg",
+            "duration": null,
+            "view_count": null,
+            "uploader": null,
+            "category": "anime/gundaminfo",
+            "thumbnail": "https://i.ytimg.com/vi/PR-z7GkyEzg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBuxJJgGHADYJxliFOw0AGabavo4Q",
             "channel": null
         }
     ]
