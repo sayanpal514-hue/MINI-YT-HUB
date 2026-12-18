@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-18T02:22:30.165591Z",
+    "last_updated": "2026-12-18T08:30:37.916863Z",
     "show_name": "One Piece",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for One Piece.",
-    "total_episodes": 86,
+    "total_episodes": 87,
     "episodes": [
         {
             "id": "jPX2ndKV2Xw",
             "title": "One Piece Episode 1: Hindi Dubbed - The Start of an Epic Adventure!",
             "url": "https://www.youtube.com/watch?v=jPX2ndKV2Xw",
             "duration": 818,
-            "view_count": 196274,
+            "view_count": 196525,
             "uploader": "Nandani Art",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAP&rs=AOn4CLCvo1qUPCn0-dovpYZtYA9wtKhYsg"
@@ -101,7 +101,7 @@
             "title": "One Piece Season 1 | Episode 1 | Hindi Dubbed | East Blue",
             "url": "https://www.youtube.com/watch?v=Gr6hJF-Hc1w",
             "duration": 1601,
-            "view_count": 34083,
+            "view_count": 34161,
             "uploader": "Habibi anime -galaxy ",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAP&rs=AOn4CLDH_5HvJaSqc2pgf29-zAiiMVh0ig"
@@ -711,7 +711,7 @@
             "title": "One piece episode 2 in Hindi dubbed best anime Hindi edit",
             "url": "https://www.youtube.com/watch?v=o0GuHqHfcj0",
             "duration": 1201,
-            "view_count": 8333,
+            "view_count": 8337,
             "uploader": "Karan_Era",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/o0GuHqHfcj0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAplmvYXYlsKUZgvukKhPhL3Y7kzA"
@@ -865,6 +865,16 @@
             "uploader": "NOT NIGHTMARE ANIME",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/rk8zOti48kM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlLaKgEZbgF2B6_yaIZDCM3PhqjA"
+        },
+        {
+            "id": "34EafGIech0",
+            "title": "One Piece Episode 1 In Hindi Dubbed Best Anime Comedy_ Adventure",
+            "url": "https://www.youtube.com/watch?v=34EafGIech0",
+            "duration": 1196,
+            "view_count": 543,
+            "uploader": "Anime Decodes\n\n",
+            "category": "anime/one_piece",
+            "thumbnail": "https://i.ytimg.com/vi/34EafGIech0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbDVwCWPg6QVS-t8JVsFwX-Svwnw"
         }
     ]
 }

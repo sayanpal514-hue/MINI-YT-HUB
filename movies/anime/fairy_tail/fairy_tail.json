@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-18T02:22:30.529295Z",
+    "last_updated": "2026-12-18T08:30:37.943842Z",
     "show_name": "Fairy Tail",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Fairy Tail.",
-    "total_episodes": 204,
+    "total_episodes": 205,
     "episodes": [
         {
             "id": "pGN56s0f3lo",
@@ -1131,7 +1131,7 @@
             "title": "Correct the mistakes | Own It in Hindi | @HindiFairyTales",
             "url": "https://www.youtube.com/watch?v=-T6TXvFnOVs",
             "duration": 856,
-            "view_count": 2757720,
+            "view_count": 2766311,
             "uploader": "Hindi Fairy Tales",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/-T6TXvFnOVs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLASUptW_WmsWCLrr9RiwAHzDsqL2A"
@@ -2031,7 +2031,7 @@
             "title": "The Secret of the Golden Lotus | Hindi Fairy Tales | Cartoon Video #fairytales",
             "url": "https://www.youtube.com/watch?v=YOcUIqTe0SQ",
             "duration": 1794,
-            "view_count": 325228,
+            "view_count": 345849,
             "uploader": "WOA Fairy Tales - Hindi",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/YOcUIqTe0SQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1wtZ4xgTpLpMQ3-y0zAKwkINq5w"
@@ -2045,6 +2045,16 @@
             "uploader": "Bonsalol",
             "category": "anime/fairy_tail",
             "thumbnail": "https://i.ytimg.com/vi/6wrQrt3TX-4/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB_aidzfLNw3CD0_P5XxaV9lVTdag"
+        },
+        {
+            "id": "381sSrjBUWM",
+            "title": "Princess Lost in the Kingdom of Spider-Humans | Hindi Fairy Tales | Cartoon Video #fairytales",
+            "url": "https://www.youtube.com/watch?v=381sSrjBUWM",
+            "duration": 1927,
+            "view_count": 25308,
+            "uploader": "WOA Fairy Tales - Hindi",
+            "category": "anime/fairy_tail",
+            "thumbnail": "https://i.ytimg.com/vi/381sSrjBUWM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAVCYQcpcANIMwBq0Ze0cAwdoT-MQ"
         }
     ]
 }
