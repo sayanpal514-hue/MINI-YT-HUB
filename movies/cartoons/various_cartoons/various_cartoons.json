@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-18T15:18:28.026504Z",
+    "last_updated": "2026-12-19T07:58:26.250197Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 37,
+    "total_episodes": 38,
     "episodes": [
         {
             "id": "w4EZwfxmPYg",
@@ -411,6 +411,17 @@
             "uploader": "Sonic Gang",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/KZiNOuBn3BM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCMPCdWZnP9rilq9GL-5OXg-DMMbQ",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "jytMdEKxcfg",
+            "title": "एक बेबाक तस्वीर Oggy and the Cockroaches हिंदी Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=jytMdEKxcfg",
+            "duration": 4001,
+            "view_count": 892044,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/jytMdEKxcfg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpejxPI4uc5t_t5ONOLTCGGVqCqA",
             "show_name": "Various Cartoons"
         }
     ]
