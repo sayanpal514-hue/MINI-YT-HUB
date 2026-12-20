@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-20T14:34:49.338467Z",
-    "total_movies": 496,
+    "last_updated": "2026-12-20T18:49:08.226613Z",
+    "total_movies": 498,
     "movies": [
         {
             "id": "-KOsMJ4DgdI",
@@ -1367,7 +1367,7 @@
             "title": "VIOLENT - Full Hollywood Action Movie Hindi Dubbed | Scott Adkins | Hindi Action Thriller Movie",
             "url": "https://www.youtube.com/watch?v=K9TSxABKbmU",
             "duration": 5143,
-            "view_count": 798963,
+            "view_count": 800100,
             "uploader": "Majestic Movies Hindi",
             "category": "hollywood/action",
             "thumbnail": "https://i.ytimg.com/vi/K9TSxABKbmU/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCn6WF5kv6eQmkEADIpLSivgZ3rgg"
@@ -1507,7 +1507,7 @@
             "title": "THE RETALIATOR - Full Hollywood Action Movie Hindi Dubbed | Tim F, Don | Hindi Action Thriller Movie",
             "url": "https://www.youtube.com/watch?v=_OgEv8WrPQE",
             "duration": 5310,
-            "view_count": 475341,
+            "view_count": 475582,
             "uploader": "Majestic Movies Hindi",
             "category": "hollywood/action",
             "thumbnail": "https://i.ytimg.com/vi/_OgEv8WrPQE/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQD4setaoC-KrokjGpxwJXEnnHBg"
@@ -2367,7 +2367,7 @@
             "title": "AGENT X - Hollywood Movie Hindi Dubbed | Hindi Action Movie",
             "url": "https://www.youtube.com/watch?v=jUHBaH3-9RU",
             "duration": 5681,
-            "view_count": 6759997,
+            "view_count": 6763069,
             "uploader": "Majestic Movies Hindi",
             "category": "hollywood/action",
             "thumbnail": "https://i.ytimg.com/vi/jUHBaH3-9RU/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYvPRQX_tm5ZmL-FdBvJmJq1W-3w"
@@ -4147,7 +4147,7 @@
             "title": "SIX GHOSTS | Hindi Dubbed | Ryan Reynolds | Mélanie Laurent | Hollywood Action Thriller Movie",
             "url": "https://www.youtube.com/watch?v=C4XcEYLaU9M",
             "duration": 7332,
-            "view_count": 334847,
+            "view_count": 344240,
             "uploader": "Boba Movies",
             "category": "hollywood/action",
             "thumbnail": "https://i.ytimg.com/vi/C4XcEYLaU9M/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDe_lvce6V5VTuUIJjxTJKM8xNdYQ"
@@ -4957,10 +4957,30 @@
             "title": "Allu Arjun (HD) - New Released Full Hindi Dubbed Movies | New South Blockbuster Action Movie",
             "url": "https://www.youtube.com/watch?v=7_lT3fiJMPI",
             "duration": 9254,
-            "view_count": 689248,
+            "view_count": 919545,
             "uploader": "DRJ Records Zest",
             "category": "hollywood/action",
-            "thumbnail": "https://i.ytimg.com/vi/7_lT3fiJMPI/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbgI3wYODQm8B_iEO4TOhfpO3k_Q"
+            "thumbnail": "https://i.ytimg.com/eb/vi/7_lT3fiJMPI/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBbyVqOF1RgeuN5MgsPLEDf1OBCOw&usqp=CCA"
+        },
+        {
+            "id": "60WgwmO9JWc",
+            "title": "दानव ( 4K ) Full Hindi Dubbed Blockbuster Action Movie | Danav | Shiva Rajkumar, Sri Murali, Shanvi",
+            "url": "https://www.youtube.com/watch?v=60WgwmO9JWc",
+            "duration": 8325,
+            "view_count": 824222,
+            "uploader": "Bollywood Digiplex and Vee Digiplex",
+            "category": "hollywood/action",
+            "thumbnail": "https://i.ytimg.com/vi/60WgwmO9JWc/hq2.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8_dVJRK3oYmrYOt2tISU05GvSPw"
+        },
+        {
+            "id": "UtF_26EUKo0",
+            "title": "Ground Zero (2026) | Hollywood Full Movie Hindi Dubbed | Survival Action Thriller | 4K Ultra HD",
+            "url": "https://www.youtube.com/watch?v=UtF_26EUKo0",
+            "duration": 5150,
+            "view_count": 363873,
+            "uploader": "Hollywood Hindi Dub",
+            "category": "hollywood/action",
+            "thumbnail": "https://i.ytimg.com/vi/UtF_26EUKo0/hq2.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhyIFQoPjAP&rs=AOn4CLC0spujF2mi-Wt3e2DVQiOr6j-oRg"
         }
     ]
 }
