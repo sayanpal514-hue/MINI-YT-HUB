@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-21T00:57:02.324596Z",
+    "last_updated": "2026-12-21T06:35:21.803590Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 39,
+    "total_episodes": 40,
     "episodes": [
         {
             "id": "w4EZwfxmPYg",
@@ -385,7 +385,7 @@
             "title": "हेनरी ने भोजन पकाया और अधिक | एपिसोड संकलन | Bas Karo Henry | Hindi Cartoons",
             "url": "https://www.youtube.com/watch?v=4qq9WhaUods",
             "duration": 2665,
-            "view_count": 1361131,
+            "view_count": 1361749,
             "uploader": "Bas Karo Henry",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/4qq9WhaUods/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBT7vIb5JRCSGMgCs3Oh2wEiCIHg",
@@ -433,6 +433,17 @@
             "uploader": "We Bare Bears Hindi",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/FwH-pa8OS9g/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_g6AArgIigIMCAAQARg8IFgoZTAP&rs=AOn4CLCH1O_-pSo_R939F3i-kyrHA0NKEQ",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "Rr_uBx9oceI",
+            "title": "हिंदी Oggy and the Cockroaches 💞 भारत में ओगी 💞 Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=Rr_uBx9oceI",
+            "duration": 2892,
+            "view_count": 32203994,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/Rr_uBx9oceI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBhN0E4XBvCNF8qbWLd4T8LKRriyw",
             "show_name": "Various Cartoons"
         }
     ]
