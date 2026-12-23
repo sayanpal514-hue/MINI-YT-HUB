@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-22T22:35:58.693343Z",
+    "last_updated": "2026-12-23T02:53:16.776611Z",
     "show_name": "One Piece",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for One Piece.",
-    "total_episodes": 87,
+    "total_episodes": 88,
     "episodes": [
         {
             "id": "jPX2ndKV2Xw",
             "title": "One Piece Episode 1: Hindi Dubbed - The Start of an Epic Adventure!",
             "url": "https://www.youtube.com/watch?v=jPX2ndKV2Xw",
             "duration": 818,
-            "view_count": 203830,
+            "view_count": 203979,
             "uploader": "Nandani Art",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAP&rs=AOn4CLCvo1qUPCn0-dovpYZtYA9wtKhYsg"
@@ -101,7 +101,7 @@
             "title": "One Piece Season 1 | Episode 1 | Hindi Dubbed | East Blue",
             "url": "https://www.youtube.com/watch?v=Gr6hJF-Hc1w",
             "duration": 1601,
-            "view_count": 36098,
+            "view_count": 36147,
             "uploader": "Habibi anime -galaxy ",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAP&rs=AOn4CLDH_5HvJaSqc2pgf29-zAiiMVh0ig"
@@ -451,7 +451,7 @@
             "title": "One Piece Egghead Arc Full Explained in Hindi  Ep 1089  1155  Luffy vs 5 Elders HINDI #onepiece",
             "url": "https://www.youtube.com/watch?v=xs5bHOvKBto",
             "duration": 22498,
-            "view_count": 61863,
+            "view_count": 63218,
             "uploader": "OtakuVerse",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/xs5bHOvKBto/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDoKNNvkH8anafeO4DtP0jXK-plIA"
@@ -875,6 +875,16 @@
             "uploader": "Anime Decodes\n\n",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/34EafGIech0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbDVwCWPg6QVS-t8JVsFwX-Svwnw"
+        },
+        {
+            "id": "CHM1Yts0l9w",
+            "title": "One piece Sigma 💀 funny moments in Hindi | EP 2 | luffy zoro attitude moments",
+            "url": "https://www.youtube.com/watch?v=CHM1Yts0l9w",
+            "duration": 653,
+            "view_count": 382,
+            "uploader": "UCHIHA X EDITZ ",
+            "category": "anime/one_piece",
+            "thumbnail": "https://i.ytimg.com/vi/CHM1Yts0l9w/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCORr4Uayc-iSCm1wDC0QDSUE0PIQ"
         }
     ]
 }
