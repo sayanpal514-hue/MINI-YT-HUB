@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-25T00:57:45.529638Z",
+    "last_updated": "2026-12-25T07:14:12.889851Z",
     "show_name": "One Piece",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for One Piece.",
-    "total_episodes": 90,
+    "total_episodes": 91,
     "episodes": [
         {
             "id": "jPX2ndKV2Xw",
             "title": "One Piece Episode 1: Hindi Dubbed - The Start of an Epic Adventure!",
             "url": "https://www.youtube.com/watch?v=jPX2ndKV2Xw",
             "duration": 818,
-            "view_count": 207456,
+            "view_count": 207798,
             "uploader": "Nandani Art",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAP&rs=AOn4CLCvo1qUPCn0-dovpYZtYA9wtKhYsg"
@@ -101,7 +101,7 @@
             "title": "One Piece Season 1 | Episode 1 | Hindi Dubbed | East Blue",
             "url": "https://www.youtube.com/watch?v=Gr6hJF-Hc1w",
             "duration": 1601,
-            "view_count": 36944,
+            "view_count": 37011,
             "uploader": "Habibi anime -galaxy ",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAP&rs=AOn4CLDH_5HvJaSqc2pgf29-zAiiMVh0ig"
@@ -711,7 +711,7 @@
             "title": "One piece episode 2 in Hindi dubbed best anime Hindi edit",
             "url": "https://www.youtube.com/watch?v=o0GuHqHfcj0",
             "duration": 1201,
-            "view_count": 8657,
+            "view_count": 8677,
             "uploader": "Karan_Era",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/o0GuHqHfcj0/hqdefault.jpg?sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAplmvYXYlsKUZgvukKhPhL3Y7kzA"
@@ -861,7 +861,7 @@
             "title": "ONE PIECE EPISODE 1200 🔥 | Hindi Dubbed | Luffy's Next Big Adventure 😱 | NOT NIGHTMARE ANIME",
             "url": "https://www.youtube.com/watch?v=rk8zOti48kM",
             "duration": 839,
-            "view_count": 89,
+            "view_count": 93,
             "uploader": "NOT NIGHTMARE ANIME",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/rk8zOti48kM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBlLaKgEZbgF2B6_yaIZDCM3PhqjA"
@@ -891,7 +891,7 @@
             "title": "ONE PIECE – SEASON 1 EPISODE 1 | HINDI DUB 🎬 ( S01E01) | LEGAL INDIA 🇮🇳",
             "url": "https://www.youtube.com/watch?v=_T09iJA3mXs",
             "duration": 1601,
-            "view_count": 59,
+            "view_count": 64,
             "uploader": "LEGAL INDIA",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/_T09iJA3mXs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOOiqtqEP2DaE548bvANqpux1SPQ"
@@ -905,6 +905,16 @@
             "uploader": "Ultra Movie Parlour",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/K2QsUZgLeYQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByEBqdO_e5Ig4JpCVzt40Y2SCppA"
+        },
+        {
+            "id": "V9sYhy3SSBw",
+            "title": "ONE  PIECE FULL SEASON IN HINDI DUBBED😶‍🌫😶‍🌫",
+            "url": "https://www.youtube.com/watch?v=V9sYhy3SSBw",
+            "duration": 818,
+            "view_count": 0,
+            "uploader": "Anima world",
+            "category": "anime/one_piece",
+            "thumbnail": "https://i.ytimg.com/vi/V9sYhy3SSBw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCksOgPLRd2yIz-enspYmetfcLWKw"
         }
     ]
 }
