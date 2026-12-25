@@ -1,20 +1,20 @@
 {
-    "last_updated": "2026-12-25T07:14:12.889851Z",
+    "last_updated": "2026-12-25T14:49:34.159853Z",
     "show_name": "One Piece",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for One Piece.",
-    "total_episodes": 91,
+    "total_episodes": 92,
     "episodes": [
         {
             "id": "jPX2ndKV2Xw",
             "title": "One Piece Episode 1: Hindi Dubbed - The Start of an Epic Adventure!",
             "url": "https://www.youtube.com/watch?v=jPX2ndKV2Xw",
             "duration": 818,
-            "view_count": 207798,
+            "view_count": 208782,
             "uploader": "Nandani Art",
             "category": "anime/one_piece",
-            "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAP&rs=AOn4CLCvo1qUPCn0-dovpYZtYA9wtKhYsg"
+            "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE6COADEI4CSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAPuAL3GA==&rs=AOn4CLBDuXwQEaLPxFPNwBoYl4n1jKdPYA"
         },
         {
             "id": "jh5Znp9DXWM",
@@ -101,10 +101,10 @@
             "title": "One Piece Season 1 | Episode 1 | Hindi Dubbed | East Blue",
             "url": "https://www.youtube.com/watch?v=Gr6hJF-Hc1w",
             "duration": 1601,
-            "view_count": 37011,
+            "view_count": 37105,
             "uploader": "Habibi anime -galaxy ",
             "category": "anime/one_piece",
-            "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAP&rs=AOn4CLDH_5HvJaSqc2pgf29-zAiiMVh0ig"
+            "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE6COADEI4CSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAPuAL3GA==&rs=AOn4CLDw4nFv0WemIfUefRLwxkmldQfABA"
         },
         {
             "id": "bV1q7sIlzYg",
@@ -891,10 +891,10 @@
             "title": "ONE PIECE – SEASON 1 EPISODE 1 | HINDI DUB 🎬 ( S01E01) | LEGAL INDIA 🇮🇳",
             "url": "https://www.youtube.com/watch?v=_T09iJA3mXs",
             "duration": 1601,
-            "view_count": 64,
+            "view_count": 77,
             "uploader": "LEGAL INDIA",
             "category": "anime/one_piece",
-            "thumbnail": "https://i.ytimg.com/vi/_T09iJA3mXs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOOiqtqEP2DaE548bvANqpux1SPQ"
+            "thumbnail": "https://i.ytimg.com/vi/_T09iJA3mXs/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBq5om8S7wJL5pPPyRH0NiDMtUoAA"
         },
         {
             "id": "K2QsUZgLeYQ",
@@ -915,6 +915,16 @@
             "uploader": "Anima world",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/V9sYhy3SSBw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCksOgPLRd2yIz-enspYmetfcLWKw"
+        },
+        {
+            "id": "X0m4p5aTPHg",
+            "title": "ONE PIECE – SEASON 21 EPISODE 1 | HINDI DUB 🎬 ( S21E01) | LEGAL INDIA 🇮🇳",
+            "url": "https://www.youtube.com/watch?v=X0m4p5aTPHg",
+            "duration": 920,
+            "view_count": 1,
+            "uploader": "LEGAL INDIA",
+            "category": "anime/one_piece",
+            "thumbnail": "https://i.ytimg.com/vi/X0m4p5aTPHg/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAdEtgCYaLUNfPd1qcIBmT4Y-p-gw"
         }
     ]
 }
