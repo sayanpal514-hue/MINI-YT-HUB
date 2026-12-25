@@ -1,17 +1,17 @@
 {
-    "last_updated": "2026-12-24T20:52:07.971575Z",
+    "last_updated": "2026-12-25T00:57:45.529638Z",
     "show_name": "One Piece",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for One Piece.",
-    "total_episodes": 89,
+    "total_episodes": 90,
     "episodes": [
         {
             "id": "jPX2ndKV2Xw",
             "title": "One Piece Episode 1: Hindi Dubbed - The Start of an Epic Adventure!",
             "url": "https://www.youtube.com/watch?v=jPX2ndKV2Xw",
             "duration": 818,
-            "view_count": 207399,
+            "view_count": 207456,
             "uploader": "Nandani Art",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/jPX2ndKV2Xw/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARg8IFwocjAP&rs=AOn4CLCvo1qUPCn0-dovpYZtYA9wtKhYsg"
@@ -101,7 +101,7 @@
             "title": "One Piece Season 1 | Episode 1 | Hindi Dubbed | East Blue",
             "url": "https://www.youtube.com/watch?v=Gr6hJF-Hc1w",
             "duration": 1601,
-            "view_count": 36890,
+            "view_count": 36944,
             "uploader": "Habibi anime -galaxy ",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/Gr6hJF-Hc1w/hqdefault.jpg?sqp=-oaymwE2COADEI4CSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gSAAugCigIMCAAQARhyIDgoPjAP&rs=AOn4CLDH_5HvJaSqc2pgf29-zAiiMVh0ig"
@@ -891,10 +891,20 @@
             "title": "ONE PIECE – SEASON 1 EPISODE 1 | HINDI DUB 🎬 ( S01E01) | LEGAL INDIA 🇮🇳",
             "url": "https://www.youtube.com/watch?v=_T09iJA3mXs",
             "duration": 1601,
-            "view_count": 55,
+            "view_count": 59,
             "uploader": "LEGAL INDIA",
             "category": "anime/one_piece",
             "thumbnail": "https://i.ytimg.com/vi/_T09iJA3mXs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDOOiqtqEP2DaE548bvANqpux1SPQ"
+        },
+        {
+            "id": "K2QsUZgLeYQ",
+            "title": "ENEMY New Released 2023 South Hindi Dubbed Movie | Vishal, Arya | Latest Blockbuster Full Movie",
+            "url": "https://www.youtube.com/watch?v=K2QsUZgLeYQ",
+            "duration": 9117,
+            "view_count": 58495249,
+            "uploader": "Ultra Movie Parlour",
+            "category": "anime/one_piece",
+            "thumbnail": "https://i.ytimg.com/vi/K2QsUZgLeYQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLByEBqdO_e5Ig4JpCVzt40Y2SCppA"
         }
     ]
 }
