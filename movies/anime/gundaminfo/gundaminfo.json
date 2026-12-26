@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-26T00:09:38.873641Z",
+    "last_updated": "2026-12-26T05:56:17.156026Z",
     "show_name": "Gundaminfo",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Gundaminfo.",
-    "total_episodes": 152,
+    "total_episodes": 153,
     "episodes": [
         {
             "id": "WFC8TBSPqFw",
@@ -1639,7 +1639,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode41",
             "url": "https://www.youtube.com/watch?v=aEtUNoqk1qQ",
             "duration": 1462,
-            "view_count": 9500,
+            "view_count": 9600,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/aEtUNoqk1qQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXoZft7iuX9bFPk2iwtmm1RQN8nQ",
@@ -1650,7 +1650,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode42",
             "url": "https://www.youtube.com/watch?v=FNxI0ZHY9y8",
             "duration": 1462,
-            "view_count": 8300,
+            "view_count": 8400,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/FNxI0ZHY9y8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_HABaQ9hARuLrYijjtHH3w7uFFw",
@@ -1661,7 +1661,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode43",
             "url": "https://www.youtube.com/watch?v=gfsZ9d1TT2M",
             "duration": 1462,
-            "view_count": 11000,
+            "view_count": 12000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/gfsZ9d1TT2M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEBUiXwDjHj6hbFV8kwDM85gvwsQ",
@@ -1676,6 +1676,17 @@
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/pn-IupPlBgg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwXz2dLvv3mU_pfD8H7Cwi4gU4GA",
+            "channel": null
+        },
+        {
+            "id": "58VhuKSDFTc",
+            "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode44",
+            "url": "https://www.youtube.com/watch?v=58VhuKSDFTc",
+            "duration": 1462,
+            "view_count": 3900,
+            "uploader": null,
+            "category": "anime/gundaminfo",
+            "thumbnail": "https://i.ytimg.com/vi/58VhuKSDFTc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDo5jV7vRPuHE8_FGTe8FzTI30Udg",
             "channel": null
         }
     ]
