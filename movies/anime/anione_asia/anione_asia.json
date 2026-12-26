@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-26T05:56:17.092322Z",
+    "last_updated": "2026-12-26T12:03:34.925157Z",
     "show_name": "Anione Asia",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Anione Asia.",
-    "total_episodes": 13,
+    "total_episodes": 14,
     "episodes": [
         {
             "id": "CVCMjdk3QgE",
@@ -147,6 +147,17 @@
             "uploader": null,
             "category": "anime/anione_asia",
             "thumbnail": "https://i.ytimg.com/vi/JZYzHMbnRhw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZ8VqhvwTytorBfu22aq8_MnIaEA",
+            "channel": null
+        },
+        {
+            "id": "zBKlZVzEef4",
+            "title": "《My Hero Academia: Save! Rescue Training!》 (ENG sub | JP dub)【Ani-One Asia】",
+            "url": "https://www.youtube.com/watch?v=zBKlZVzEef4",
+            "duration": 1577,
+            "view_count": 770,
+            "uploader": null,
+            "category": "anime/anione_asia",
+            "thumbnail": "https://i.ytimg.com/vi/zBKlZVzEef4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDRtj2ZGxewUJeHt20D3EiAFcqOkg",
             "channel": null
         }
     ]
