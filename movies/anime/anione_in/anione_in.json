@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-30T12:25:23.317990Z",
+    "last_updated": "2026-12-30T19:54:16.891840Z",
     "show_name": "Anione In",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Anione In.",
-    "total_episodes": 32,
+    "total_episodes": 33,
     "episodes": [
         {
             "id": "r0FAuu-EVsk",
@@ -356,6 +356,17 @@
             "uploader": null,
             "category": "anime/anione_in",
             "thumbnail": "https://i.ytimg.com/vi/YkU5KG6sIfo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDs5Lan_1sNhYW1nHkQHKEb5a1vrg",
+            "channel": null
+        },
+        {
+            "id": "cNmmEBWED2U",
+            "title": "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
+            "url": "https://www.youtube.com/watch?v=cNmmEBWED2U",
+            "duration": null,
+            "view_count": null,
+            "uploader": null,
+            "category": "anime/anione_in",
+            "thumbnail": "https://i.ytimg.com/vi/cNmmEBWED2U/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC1elsLOJ111ACcIE5MhOsJr57cmg",
             "channel": null
         }
     ]
