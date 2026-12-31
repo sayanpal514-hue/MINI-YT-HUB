@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-30T19:54:17.042936Z",
+    "last_updated": "2026-12-31T15:42:45.512575Z",
     "show_name": "Various Cartoons",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Various Cartoons.",
-    "total_episodes": 41,
+    "total_episodes": 42,
     "episodes": [
         {
             "id": "w4EZwfxmPYg",
@@ -455,6 +455,17 @@
             "uploader": "Oggy Hindi - हिन्दी",
             "category": "cartoons/various_cartoons",
             "thumbnail": "https://i.ytimg.com/vi/k5q5o3tDorA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqdhTZEGKSpSu-R2g-FnAzYCmrvg",
+            "show_name": "Various Cartoons"
+        },
+        {
+            "id": "pDYFFUDaw7g",
+            "title": "गुप्त अड्डा Oggy and the Cockroaches हिंदी  Hindi Cartoons for Kids",
+            "url": "https://www.youtube.com/watch?v=pDYFFUDaw7g",
+            "duration": 4478,
+            "view_count": 436467,
+            "uploader": "Oggy Hindi - हिन्दी",
+            "category": "cartoons/various_cartoons",
+            "thumbnail": "https://i.ytimg.com/vi/pDYFFUDaw7g/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLANnXGRkEBIt9kasNOzpZvfFoZh7Q",
             "show_name": "Various Cartoons"
         }
     ]
