@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-31T00:44:58.764379Z",
+    "last_updated": "2026-12-31T07:32:37.574630Z",
     "show_name": "Gundaminfo",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Gundaminfo.",
-    "total_episodes": 157,
+    "total_episodes": 158,
     "episodes": [
         {
             "id": "WFC8TBSPqFw",
@@ -1650,7 +1650,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode42",
             "url": "https://www.youtube.com/watch?v=FNxI0ZHY9y8",
             "duration": 1462,
-            "view_count": 9800,
+            "view_count": 9900,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/FNxI0ZHY9y8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD_HABaQ9hARuLrYijjtHH3w7uFFw",
@@ -1694,7 +1694,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode45",
             "url": "https://www.youtube.com/watch?v=uKEj0balCXg",
             "duration": 1462,
-            "view_count": 15000,
+            "view_count": 16000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/uKEj0balCXg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXAS-XJ-jy-bpeqnS9MY3O5xcCrw",
@@ -1727,10 +1727,21 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode48",
             "url": "https://www.youtube.com/watch?v=T-daPYhmxrg",
             "duration": 1462,
-            "view_count": 9400,
+            "view_count": 10000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/T-daPYhmxrg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCF-K_3Z99Kxrgr6KiFuQWpVcaEnA",
+            "channel": null
+        },
+        {
+            "id": "ZeHfEmiHZSU",
+            "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode49",
+            "url": "https://www.youtube.com/watch?v=ZeHfEmiHZSU",
+            "duration": 1462,
+            "view_count": 5300,
+            "uploader": null,
+            "category": "anime/gundaminfo",
+            "thumbnail": "https://i.ytimg.com/vi/ZeHfEmiHZSU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpdkVf_H5wZDePG0ZQ3fUTfPq4Hw",
             "channel": null
         }
     ]
