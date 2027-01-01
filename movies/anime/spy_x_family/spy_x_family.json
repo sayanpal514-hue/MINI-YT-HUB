@@ -1,10 +1,10 @@
 {
-    "last_updated": "2027-01-01T17:51:32.959680Z",
+    "last_updated": "2027-01-01T23:01:20.838431Z",
     "show_name": "Spy X Family",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Spy X Family.",
-    "total_episodes": 84,
+    "total_episodes": 85,
     "episodes": [
         {
             "id": "pRuW10v8Wn4",
@@ -845,6 +845,16 @@
             "uploader": "Anime Gamers",
             "category": "anime/spy_x_family",
             "thumbnail": "https://i.ytimg.com/vi/id3-NUTYhu0/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLC29hhHDnaGTRsNMtTqJBBqEjClvg"
+        },
+        {
+            "id": "-bFGUnYJqPo",
+            "title": "Spy x Family Season 1 Episode 1 Hindi Dubbing | Spy x Family Hindi Dubbed |  #AllHindiAnimeWorld ",
+            "url": "https://www.youtube.com/watch?v=-bFGUnYJqPo",
+            "duration": 1453,
+            "view_count": 15,
+            "uploader": "all Hindi anime world ",
+            "category": "anime/spy_x_family",
+            "thumbnail": "https://i.ytimg.com/vi/-bFGUnYJqPo/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBiaJ-LtIlx-7Z8GQvYGQSq-ZBEXg"
         }
     ]
 }
