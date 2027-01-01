@@ -1,10 +1,10 @@
 {
-    "last_updated": "2026-12-31T21:34:12.415049Z",
+    "last_updated": "2027-01-01T02:06:35.116014Z",
     "show_name": "Gundaminfo",
     "language": "Hindi",
     "category": "cartoons",
     "description": "Auto-generated category for Gundaminfo.",
-    "total_episodes": 158,
+    "total_episodes": 159,
     "episodes": [
         {
             "id": "WFC8TBSPqFw",
@@ -1661,7 +1661,7 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode43",
             "url": "https://www.youtube.com/watch?v=gfsZ9d1TT2M",
             "duration": 1462,
-            "view_count": 15000,
+            "view_count": 16000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/gfsZ9d1TT2M/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAEBUiXwDjHj6hbFV8kwDM85gvwsQ",
@@ -1672,7 +1672,7 @@
             "title": "Special interview with Takeo Otsuka【Mobile Suit Gundam RG XARX-ZERO】",
             "url": "https://www.youtube.com/watch?v=pn-IupPlBgg",
             "duration": 1207,
-            "view_count": 42000,
+            "view_count": 43000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/pn-IupPlBgg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAwXz2dLvv3mU_pfD8H7Cwi4gU4GA",
@@ -1738,10 +1738,21 @@
             "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode49",
             "url": "https://www.youtube.com/watch?v=ZeHfEmiHZSU",
             "duration": 1462,
-            "view_count": 10000,
+            "view_count": 11000,
             "uploader": null,
             "category": "anime/gundaminfo",
             "thumbnail": "https://i.ytimg.com/vi/ZeHfEmiHZSU/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCpdkVf_H5wZDePG0ZQ3fUTfPq4Hw",
+            "channel": null
+        },
+        {
+            "id": "pZDRh_1T3KE",
+            "title": "【EN Dub】Mobile Suit Gundam SEED DESTINY - Episode50",
+            "url": "https://www.youtube.com/watch?v=pZDRh_1T3KE",
+            "duration": null,
+            "view_count": null,
+            "uploader": null,
+            "category": "anime/gundaminfo",
+            "thumbnail": "https://i.ytimg.com/vi/pZDRh_1T3KE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC5CMGtvxr3e3X861PuvwE8qsZ2Hg",
             "channel": null
         }
     ]
